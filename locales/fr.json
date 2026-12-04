@@ -1,0 +1,520 @@
+{
+  "meta": {
+    "title": "QR Studio",
+    "description": "Créez, personnalisez et exportez des QR codes fiables. Vos créations restent dans votre navigateur."
+  },
+  "common": {
+    "cancel": "Annuler",
+    "close": "Fermer",
+    "save": "Enregistrer",
+    "delete": "Supprimer",
+    "rename": "Renommer",
+    "duplicate": "Dupliquer",
+    "open": "Ouvrir",
+    "retry": "Réessayer",
+    "copy": "Copier",
+    "copied": "Copié dans le presse-papiers",
+    "copyFailed": "Copie impossible. Sélectionnez le texte et copiez-le manuellement.",
+    "optional": "Facultatif",
+    "on": "Activé",
+    "off": "Désactivé",
+    "skipToContent": "Aller au contenu",
+    "loading": "Chargement…",
+    "moreActions": "Autres actions pour {name}",
+    "showPassword": "Afficher le mot de passe",
+    "hidePassword": "Masquer le mot de passe"
+  },
+  "nav": {
+    "projects": "Projets",
+    "newQr": "Nouveau QR code",
+    "home": "Accueil QR Studio"
+  },
+  "theme": {
+    "label": "Thème",
+    "light": "Clair",
+    "dark": "Sombre",
+    "system": "Système"
+  },
+  "language": {
+    "label": "Langue",
+    "en": "English",
+    "ar": "العربية",
+    "fr": "Français"
+  },
+  "dashboard": {
+    "title": "Vos QR codes",
+    "subtitle": "Les créations sont enregistrées uniquement dans ce navigateur. Rien n'est envoyé.",
+    "count": {
+      "zero": "Aucune création enregistrée",
+      "one": "{count} création enregistrée",
+      "two": "{count} créations enregistrées",
+      "few": "{count} créations enregistrées",
+      "many": "{count} créations enregistrées",
+      "other": "{count} créations enregistrées"
+    },
+    "searchLabel": "Rechercher des créations",
+    "searchPlaceholder": "Rechercher par nom",
+    "sortLabel": "Trier par",
+    "sort": {
+      "updated": "Dernière modification",
+      "created": "Date de création",
+      "name": "Nom"
+    },
+    "quickStart": "Commencer par un type de contenu",
+    "emptyTitle": "Aucune création enregistrée",
+    "emptyBody": "Choisissez ce que votre QR code doit ouvrir, personnalisez-le, puis enregistrez-le ici pour le modifier ou l'exporter plus tard.",
+    "emptyAction": "Créer un QR code",
+    "noResultsTitle": "Aucune création ne correspond à « {query} »",
+    "noResultsBody": "Vérifiez l'orthographe ou effacez la recherche pour tout afficher.",
+    "clearSearch": "Effacer la recherche",
+    "errorTitle": "Impossible de charger les créations",
+    "errorBody": "Ce navigateur bloque le stockage local. Autorisez les données de site pour cette page, puis réessayez.",
+    "edited": "Modifié le {date}",
+    "download": "Télécharger en PNG",
+    "noPreview": "Pas d'aperçu"
+  },
+  "types": {
+    "url": {
+      "label": "Site web",
+      "description": "Ouvrir une page web"
+    },
+    "text": {
+      "label": "Texte",
+      "description": "Afficher un message"
+    },
+    "wifi": {
+      "label": "Wi-Fi",
+      "description": "Rejoindre un réseau"
+    },
+    "email": {
+      "label": "E-mail",
+      "description": "Écrire un e-mail"
+    },
+    "phone": {
+      "label": "Téléphone",
+      "description": "Appeler un numéro"
+    },
+    "sms": {
+      "label": "SMS",
+      "description": "Envoyer un SMS"
+    },
+    "vcard": {
+      "label": "Contact",
+      "description": "Enregistrer une fiche"
+    },
+    "whatsapp": {
+      "label": "WhatsApp",
+      "description": "Démarrer une discussion"
+    },
+    "location": {
+      "label": "Lieu",
+      "description": "Ouvrir un point sur la carte"
+    }
+  },
+  "fields": {
+    "url": {
+      "url": {
+        "label": "Adresse web",
+        "placeholder": "https://exemple.fr",
+        "hint": "https:// est ajouté s'il manque."
+      }
+    },
+    "text": {
+      "text": {
+        "label": "Message",
+        "placeholder": "Saisissez le texte affiché après le scan"
+      }
+    },
+    "wifi": {
+      "ssid": {
+        "label": "Nom du réseau (SSID)",
+        "placeholder": "Mon réseau"
+      },
+      "encryption": {
+        "label": "Sécurité"
+      },
+      "password": {
+        "label": "Mot de passe",
+        "placeholder": "Mot de passe du réseau"
+      },
+      "hidden": {
+        "label": "Réseau masqué",
+        "hint": "Activez si le réseau ne diffuse pas son nom."
+      },
+      "encryptionOptions": {
+        "WPA": "WPA / WPA2 / WPA3",
+        "WEP": "WEP",
+        "nopass": "Sans mot de passe"
+      }
+    },
+    "email": {
+      "to": {
+        "label": "Destinataire",
+        "placeholder": "nom@exemple.fr"
+      },
+      "subject": {
+        "label": "Objet",
+        "placeholder": "Sujet de l'e-mail"
+      },
+      "body": {
+        "label": "Message",
+        "placeholder": "Texte prérempli"
+      }
+    },
+    "phone": {
+      "phone": {
+        "label": "Numéro de téléphone",
+        "placeholder": "+33 6 12 34 56 78",
+        "hint": "Indiquez l'indicatif pays pour qu'il fonctionne à l'étranger."
+      }
+    },
+    "sms": {
+      "phone": {
+        "label": "Numéro de téléphone",
+        "placeholder": "+33 6 12 34 56 78"
+      },
+      "message": {
+        "label": "Message",
+        "placeholder": "Texte du SMS prérempli"
+      }
+    },
+    "vcard": {
+      "sectionPerson": "Personne",
+      "sectionContact": "Coordonnées",
+      "sectionAddress": "Adresse",
+      "firstName": {
+        "label": "Prénom",
+        "placeholder": "Camille"
+      },
+      "lastName": {
+        "label": "Nom",
+        "placeholder": "Martin"
+      },
+      "organization": {
+        "label": "Entreprise",
+        "placeholder": "Nom de l'entreprise"
+      },
+      "title": {
+        "label": "Poste",
+        "placeholder": "Designer produit"
+      },
+      "mobile": {
+        "label": "Mobile",
+        "placeholder": "+33 6 12 34 56 78"
+      },
+      "workPhone": {
+        "label": "Téléphone pro",
+        "placeholder": "+33 1 23 45 67 89"
+      },
+      "email": {
+        "label": "E-mail",
+        "placeholder": "nom@exemple.fr"
+      },
+      "website": {
+        "label": "Site web",
+        "placeholder": "exemple.fr"
+      },
+      "street": {
+        "label": "Rue",
+        "placeholder": "12 rue du Marché"
+      },
+      "city": {
+        "label": "Ville",
+        "placeholder": "Ville"
+      },
+      "region": {
+        "label": "Région",
+        "placeholder": "Région"
+      },
+      "postalCode": {
+        "label": "Code postal",
+        "placeholder": "Code postal"
+      },
+      "country": {
+        "label": "Pays",
+        "placeholder": "Pays"
+      },
+      "note": {
+        "label": "Note",
+        "placeholder": "Informations complémentaires"
+      }
+    },
+    "whatsapp": {
+      "phone": {
+        "label": "Numéro WhatsApp",
+        "placeholder": "+33 6 12 34 56 78",
+        "hint": "Utilisez le numéro international complet avec l'indicatif pays."
+      },
+      "message": {
+        "label": "Message",
+        "placeholder": "Message prérempli"
+      }
+    },
+    "location": {
+      "mode": {
+        "label": "Source du lieu"
+      },
+      "modeOptions": {
+        "coordinates": "Coordonnées",
+        "url": "Lien de carte"
+      },
+      "latitude": {
+        "label": "Latitude",
+        "placeholder": "48.8584"
+      },
+      "longitude": {
+        "label": "Longitude",
+        "placeholder": "2.2945"
+      },
+      "format": {
+        "label": "S'ouvre dans"
+      },
+      "formatOptions": {
+        "maps": "Google Maps (fonctionne partout)",
+        "geo": "Application de cartes par défaut (lien geo:)"
+      },
+      "label": {
+        "label": "Nom du lieu",
+        "placeholder": "Tour Eiffel"
+      },
+      "mapsUrl": {
+        "label": "Lien Google Maps",
+        "placeholder": "https://maps.app.goo.gl/…",
+        "hint": "Dans Google Maps, choisissez Partager et copiez le lien."
+      },
+      "useCurrent": "Utiliser ma position actuelle",
+      "locating": "Recherche de votre position…",
+      "locateFailed": "Position introuvable. Autorisez l'accès à la localisation ou saisissez des coordonnées.",
+      "locateUnsupported": "Ce navigateur ne peut pas partager votre position. Saisissez des coordonnées."
+    }
+  },
+  "validation": {
+    "required": "Ce champ est obligatoire.",
+    "url": "Saisissez une adresse web valide, par exemple exemple.fr.",
+    "urlProtocol": "Seuls les liens http et https sont pris en charge.",
+    "email": "Saisissez une adresse e-mail valide, par exemple nom@exemple.fr.",
+    "phone": "Saisissez un numéro valide avec des chiffres, des espaces, + ou -.",
+    "whatsappPhone": "Saisissez 7 à 15 chiffres, indicatif pays compris.",
+    "ssidLength": "Le nom du réseau ne peut pas dépasser 32 octets.",
+    "wpaLength": "Les mots de passe WPA comptent de 8 à 63 caractères.",
+    "wepLength": "Les clés WEP comptent 5 ou 13 caractères, ou 10 ou 26 chiffres hexadécimaux.",
+    "vcardName": "Ajoutez un prénom, un nom ou une entreprise.",
+    "latitude": "La latitude doit être un nombre entre -90 et 90.",
+    "longitude": "La longitude doit être un nombre entre -180 et 180.",
+    "tooLong": "Le contenu fait {bytes} octets, mais la correction d'erreur {level} en accepte au maximum {max}. Raccourcissez-le ou baissez la correction d'erreur.",
+    "nameRequired": "Saisissez un nom.",
+    "nameTooLong": "Le nom ne peut pas dépasser 80 caractères.",
+    "color": "Saisissez une couleur hexadécimale, par exemple #1a2b3c."
+  },
+  "editor": {
+    "untitled": "QR code sans titre",
+    "nameLabel": "Nom de la création",
+    "backToProjects": "Retour aux projets",
+    "save": "Enregistrer",
+    "saving": "Enregistrement…",
+    "saved": "Modifications enregistrées",
+    "unsaved": "Modifications non enregistrées",
+    "notSaved": "Pas encore enregistré",
+    "export": "Exporter",
+    "quickDownload": "Télécharger en PNG",
+    "tabs": {
+      "content": "Contenu",
+      "design": "Style",
+      "logo": "Logo",
+      "settings": "Réglages"
+    },
+    "contentType": "Type de contenu",
+    "preview": "Aperçu",
+    "previewLabel": "Aperçu du QR code",
+    "previewEmpty": "Renseignez le contenu pour générer votre QR code.",
+    "previewInvalid": "Corrigez les champs signalés pour mettre à jour l'aperçu.",
+    "previewError": "L'aperçu n'a pas pu être dessiné. Vérifiez le logo et les couleurs, puis réessayez.",
+    "payload": "Contenu encodé",
+    "payloadBytes": "{bytes} octets",
+    "loadingProject": "Ouverture de la création…",
+    "notFoundTitle": "Cette création n'existe pas",
+    "notFoundBody": "Elle a peut-être été supprimée dans un autre onglet.",
+    "loadErrorTitle": "Impossible d'ouvrir cette création",
+    "loadErrorBody": "Le stockage local n'est pas disponible. Autorisez les données de site pour cette page, puis réessayez.",
+    "leaveTitle": "Quitter sans enregistrer ?",
+    "leaveBody": "Vos modifications de cette création seront perdues.",
+    "leaveConfirm": "Quitter",
+    "leaveCancel": "Continuer l'édition",
+    "shortcutSave": "Ctrl + S"
+  },
+  "design": {
+    "presets": "Préréglages",
+    "presetNames": {
+      "classic": "Classique",
+      "ink": "Encre",
+      "ocean": "Océan",
+      "dusk": "Crépuscule",
+      "forest": "Forêt",
+      "ember": "Braise"
+    },
+    "applyPreset": "Appliquer le préréglage {name}",
+    "shapes": "Formes",
+    "dotStyle": "Motif",
+    "cornerSquareStyle": "Cadres d'angle",
+    "cornerDotStyle": "Centres d'angle",
+    "dotStyles": {
+      "square": "Carré",
+      "dots": "Points",
+      "rounded": "Arrondi",
+      "extra-rounded": "Doux",
+      "classy": "Élégant",
+      "classy-rounded": "Élégant arrondi"
+    },
+    "cornerSquareStyles": {
+      "square": "Carré",
+      "extra-rounded": "Arrondi",
+      "dot": "Cercle"
+    },
+    "cornerDotStyles": {
+      "square": "Carré",
+      "dot": "Cercle"
+    },
+    "colors": "Couleurs",
+    "patternColor": "Motif",
+    "cornerSquareColor": "Cadres d'angle",
+    "cornerDotColor": "Centres d'angle",
+    "matchPattern": "Reprendre la couleur du motif",
+    "gradient": "Dégradé",
+    "useGradient": "Utiliser un dégradé",
+    "gradientType": "Type de dégradé",
+    "linear": "Linéaire",
+    "radial": "Radial",
+    "rotation": "Angle",
+    "startColor": "Début",
+    "endColor": "Fin",
+    "background": "Arrière-plan",
+    "backgroundColor": "Couleur d'arrière-plan",
+    "transparent": "Arrière-plan transparent",
+    "transparentHint": "PNG, SVG et PDF conservent la transparence. Le JPEG utilise du blanc.",
+    "backgroundGradient": "Utiliser un dégradé d'arrière-plan",
+    "colorValue": "Valeur hexadécimale : {label}",
+    "pickColor": "Choisir la couleur : {label}"
+  },
+  "logo": {
+    "title": "Logo",
+    "dropTitle": "Déposez une image ou choisissez un fichier",
+    "dropHint": "PNG, JPG, SVG ou WebP, 2 Mo maximum",
+    "choose": "Choisir une image",
+    "replace": "Remplacer",
+    "remove": "Retirer le logo",
+    "current": "Logo actuel",
+    "size": "Taille du logo",
+    "margin": "Espace de dégagement",
+    "hideDots": "Retirer les points sous le logo",
+    "hideDotsHint": "Garde le logo net. Le code compte sur la correction d'erreur pour combler l'espace.",
+    "placementNote": "Le logo est centré, là où il masque le moins de motifs de données.",
+    "errorType": "Ce type de fichier n'est pas pris en charge. Utilisez PNG, JPG, SVG ou WebP.",
+    "errorSize": "Cette image pèse {size} Mo. Choisissez-en une de moins de 2 Mo.",
+    "errorRead": "Impossible de lire cette image. Elle est peut-être endommagée ; essayez un autre fichier.",
+    "added": "Logo ajouté",
+    "ecRaised": "Correction d'erreur passée à Élevée pour que le code reste lisible avec un logo.",
+    "removed": "Logo retiré",
+    "adjust": "Taille et espacement"
+  },
+  "settings": {
+    "size": "Taille de la création",
+    "sizeHint": "Définit la taille de l'aperçu et l'échelle des marges. La résolution finale se choisit à l'export.",
+    "margin": "Zone de silence",
+    "marginHint": "Bordure vide autour du code. Les scanners en ont besoin pour le repérer.",
+    "errorCorrection": "Correction d'erreur",
+    "errorCorrectionHint": "Les niveaux élevés résistent aux dommages et aux logos mais densifient le motif.",
+    "levels": {
+      "L": "Faible · récupère 7 %",
+      "M": "Moyenne · récupère 15 %",
+      "Q": "Quartile · récupère 25 %",
+      "H": "Élevée · récupère 30 %"
+    },
+    "pixels": "{value} px",
+    "reset": "Réinitialiser le style",
+    "resetDone": "Style réinitialisé",
+    "resetTitle": "Réinitialiser le style ?",
+    "resetBody": "Les couleurs, formes, logo et réglages reprennent leurs valeurs par défaut. Votre contenu est conservé.",
+    "resetConfirm": "Réinitialiser",
+    "dimensions": "Taille et espacement"
+  },
+  "scan": {
+    "title": "Contrôle de lisibilité",
+    "good": "Prêt à scanner",
+    "warning": "À vérifier avant impression",
+    "error": "Risque de lecture",
+    "goodBody": "Contraste, zone de silence et taille du logo sont dans les limites sûres.",
+    "contrast": "Contraste {ratio}:1",
+    "lowContrast": "Le contraste n'est que de {ratio}:1. Assombrissez le motif ou éclaircissez l'arrière-plan.",
+    "weakContrast": "Le contraste est de {ratio}:1. Visez au moins 4:1 pour une lecture fiable.",
+    "inverted": "Motif clair sur fond sombre. Certains anciens scanners ne lisent pas les codes inversés.",
+    "logoNeedsHighEc": "Utilisez une correction Quartile ou Élevée avec un logo.",
+    "logoTooLarge": "Le logo couvre {percent} % de la largeur. Réduisez-le ou augmentez la correction d'erreur.",
+    "smallMargin": "La zone de silence est très fine. Ajoutez de la marge pour que les scanners trouvent les bords.",
+    "transparent": "Arrière-plan transparent : placez le code sur une surface claire et unie."
+  },
+  "export": {
+    "title": "Exporter le QR code",
+    "description": "Choisissez un format et une taille. Le fichier est téléchargé sur votre appareil.",
+    "format": "Format",
+    "formats": {
+      "png": {
+        "label": "PNG",
+        "description": "Image avec transparence"
+      },
+      "svg": {
+        "label": "SVG",
+        "description": "Vectoriel, à toute taille"
+      },
+      "jpeg": {
+        "label": "JPEG",
+        "description": "Image sur fond uni"
+      },
+      "pdf": {
+        "label": "PDF",
+        "description": "Page prête à imprimer"
+      }
+    },
+    "resolution": "Résolution",
+    "customSize": "Taille personnalisée en pixels",
+    "sizeRange": "Entre {min} et {max} px.",
+    "svgNote": "Le SVG est vectoriel. Cette taille n'est que la taille d'affichage par défaut.",
+    "pageSize": "Format de page",
+    "pageSizes": {
+      "a4": "A4",
+      "letter": "Lettre US",
+      "fit": "Ajusté au code"
+    },
+    "printSize": "Taille imprimée",
+    "printSizeValue": "{mm} mm",
+    "printNote": "Intégré à 300 DPI ({px} px). Pour une lecture fiable, imprimez au moins 20 mm de large.",
+    "fileName": "Nom du fichier : {name}",
+    "download": "Télécharger en {format}",
+    "exporting": "Export en cours…",
+    "done": "{file} téléchargé",
+    "failed": "L'export a échoué. Essayez une taille plus petite ou un autre format.",
+    "invalid": "Ajoutez un contenu valide avant d'exporter."
+  },
+  "projects": {
+    "saveTitle": "Enregistrer la création",
+    "saveDescription": "Nommez cette création pour la retrouver dans vos projets.",
+    "renameTitle": "Renommer la création",
+    "nameLabel": "Nom",
+    "deleteTitle": "Supprimer « {name} » ?",
+    "deleteBody": "La création sera retirée de ce navigateur. Cette action est irréversible.",
+    "copyName": "{name} (copie)",
+    "created": "Création enregistrée",
+    "updated": "Modifications enregistrées",
+    "renamed": "Renommé en « {name} »",
+    "duplicated": "« {name} » créé",
+    "deleted": "« {name} » supprimé",
+    "saveFailed": "Enregistrement impossible. Le stockage du navigateur est peut-être plein ou bloqué.",
+    "actionFailed": "L'action a échoué. Rechargez la page et réessayez.",
+    "invalidSave": "Ajoutez un contenu valide avant d'enregistrer."
+  },
+  "errors": {
+    "notFoundTitle": "Cette page n'existe pas",
+    "notFoundBody": "Vérifiez l'adresse ou revenez à vos projets.",
+    "unexpectedTitle": "Une erreur est survenue",
+    "unexpectedBody": "La page a rencontré une erreur inattendue. Réessayez ; vos créations enregistrées ne sont pas affectées."
+  }
+}

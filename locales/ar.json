@@ -1,0 +1,520 @@
+{
+  "meta": {
+    "title": "QR Studio",
+    "description": "أنشئ رموز QR وخصّصها وصدّرها بثقة. تبقى تصاميمك في متصفحك."
+  },
+  "common": {
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "save": "حفظ",
+    "delete": "حذف",
+    "rename": "إعادة تسمية",
+    "duplicate": "تكرار",
+    "open": "فتح",
+    "retry": "إعادة المحاولة",
+    "copy": "نسخ",
+    "copied": "تم النسخ إلى الحافظة",
+    "copyFailed": "تعذّر النسخ. حدّد النص وانسخه يدويًا.",
+    "optional": "اختياري",
+    "on": "مفعّل",
+    "off": "متوقف",
+    "skipToContent": "الانتقال إلى المحتوى",
+    "loading": "جارٍ التحميل…",
+    "moreActions": "إجراءات أخرى لـ {name}",
+    "showPassword": "إظهار كلمة المرور",
+    "hidePassword": "إخفاء كلمة المرور"
+  },
+  "nav": {
+    "projects": "المشاريع",
+    "newQr": "رمز QR جديد",
+    "home": "الصفحة الرئيسية لـ QR Studio"
+  },
+  "theme": {
+    "label": "المظهر",
+    "light": "فاتح",
+    "dark": "داكن",
+    "system": "حسب النظام"
+  },
+  "language": {
+    "label": "اللغة",
+    "en": "English",
+    "ar": "العربية",
+    "fr": "Français"
+  },
+  "dashboard": {
+    "title": "رموز QR الخاصة بك",
+    "subtitle": "تُحفظ التصاميم في هذا المتصفح فقط، ولا يُرفع أي شيء.",
+    "count": {
+      "zero": "لا توجد تصاميم محفوظة",
+      "one": "تصميم محفوظ واحد",
+      "two": "تصميمان محفوظان",
+      "few": "{count} تصاميم محفوظة",
+      "many": "{count} تصميمًا محفوظًا",
+      "other": "{count} تصميم محفوظ"
+    },
+    "searchLabel": "البحث في التصاميم",
+    "searchPlaceholder": "ابحث بالاسم",
+    "sortLabel": "ترتيب حسب",
+    "sort": {
+      "updated": "آخر تعديل",
+      "created": "تاريخ الإنشاء",
+      "name": "الاسم"
+    },
+    "quickStart": "ابدأ بنوع المحتوى",
+    "emptyTitle": "لا توجد تصاميم محفوظة بعد",
+    "emptyBody": "اختر ما يفتحه رمز QR، ونسّقه، ثم احفظه هنا لتعديله أو تصديره لاحقًا.",
+    "emptyAction": "إنشاء رمز QR",
+    "noResultsTitle": "لا توجد تصاميم تطابق «{query}»",
+    "noResultsBody": "تحقق من الإملاء أو امسح البحث لعرض كل التصاميم.",
+    "clearSearch": "مسح البحث",
+    "errorTitle": "تعذّر تحميل التصاميم المحفوظة",
+    "errorBody": "يمنع هذا المتصفح التخزين المحلي. اسمح ببيانات الموقع لهذه الصفحة ثم أعد المحاولة.",
+    "edited": "عُدّل في {date}",
+    "download": "تنزيل PNG",
+    "noPreview": "لا توجد معاينة"
+  },
+  "types": {
+    "url": {
+      "label": "موقع ويب",
+      "description": "فتح صفحة ويب"
+    },
+    "text": {
+      "label": "نص",
+      "description": "عرض رسالة قصيرة"
+    },
+    "wifi": {
+      "label": "Wi-Fi",
+      "description": "الاتصال بشبكة"
+    },
+    "email": {
+      "label": "بريد إلكتروني",
+      "description": "كتابة رسالة بريد"
+    },
+    "phone": {
+      "label": "هاتف",
+      "description": "الاتصال برقم"
+    },
+    "sms": {
+      "label": "رسالة SMS",
+      "description": "إرسال رسالة نصية"
+    },
+    "vcard": {
+      "label": "جهة اتصال",
+      "description": "حفظ بطاقة اتصال"
+    },
+    "whatsapp": {
+      "label": "واتساب",
+      "description": "بدء محادثة"
+    },
+    "location": {
+      "label": "موقع",
+      "description": "فتح نقطة على الخريطة"
+    }
+  },
+  "fields": {
+    "url": {
+      "url": {
+        "label": "عنوان الويب",
+        "placeholder": "https://example.com",
+        "hint": "تُضاف https:// تلقائيًا إذا لم تكتبها."
+      }
+    },
+    "text": {
+      "text": {
+        "label": "الرسالة",
+        "placeholder": "اكتب النص الذي سيظهر بعد المسح"
+      }
+    },
+    "wifi": {
+      "ssid": {
+        "label": "اسم الشبكة (SSID)",
+        "placeholder": "شبكة المنزل"
+      },
+      "encryption": {
+        "label": "الحماية"
+      },
+      "password": {
+        "label": "كلمة المرور",
+        "placeholder": "كلمة مرور الشبكة"
+      },
+      "hidden": {
+        "label": "شبكة مخفية",
+        "hint": "فعّل هذا الخيار إذا كانت الشبكة لا تبث اسمها."
+      },
+      "encryptionOptions": {
+        "WPA": "WPA / WPA2 / WPA3",
+        "WEP": "WEP",
+        "nopass": "بدون كلمة مرور"
+      }
+    },
+    "email": {
+      "to": {
+        "label": "المستلم",
+        "placeholder": "name@example.com"
+      },
+      "subject": {
+        "label": "الموضوع",
+        "placeholder": "موضوع الرسالة"
+      },
+      "body": {
+        "label": "الرسالة",
+        "placeholder": "نص الرسالة المعبأ مسبقًا"
+      }
+    },
+    "phone": {
+      "phone": {
+        "label": "رقم الهاتف",
+        "placeholder": "+971 50 123 4567",
+        "hint": "أضف رمز الدولة ليعمل الرقم من الخارج."
+      }
+    },
+    "sms": {
+      "phone": {
+        "label": "رقم الهاتف",
+        "placeholder": "+971 50 123 4567"
+      },
+      "message": {
+        "label": "الرسالة",
+        "placeholder": "نص الرسالة المعبأ مسبقًا"
+      }
+    },
+    "vcard": {
+      "sectionPerson": "الشخص",
+      "sectionContact": "بيانات الاتصال",
+      "sectionAddress": "العنوان",
+      "firstName": {
+        "label": "الاسم الأول",
+        "placeholder": "ليلى"
+      },
+      "lastName": {
+        "label": "اسم العائلة",
+        "placeholder": "حداد"
+      },
+      "organization": {
+        "label": "الشركة",
+        "placeholder": "اسم الشركة"
+      },
+      "title": {
+        "label": "المسمى الوظيفي",
+        "placeholder": "مصممة منتجات"
+      },
+      "mobile": {
+        "label": "الجوال",
+        "placeholder": "+971 50 123 4567"
+      },
+      "workPhone": {
+        "label": "هاتف العمل",
+        "placeholder": "+971 4 123 4567"
+      },
+      "email": {
+        "label": "البريد الإلكتروني",
+        "placeholder": "name@example.com"
+      },
+      "website": {
+        "label": "الموقع الإلكتروني",
+        "placeholder": "example.com"
+      },
+      "street": {
+        "label": "الشارع",
+        "placeholder": "12 شارع السوق"
+      },
+      "city": {
+        "label": "المدينة",
+        "placeholder": "المدينة"
+      },
+      "region": {
+        "label": "المنطقة أو الولاية",
+        "placeholder": "المنطقة"
+      },
+      "postalCode": {
+        "label": "الرمز البريدي",
+        "placeholder": "الرمز البريدي"
+      },
+      "country": {
+        "label": "الدولة",
+        "placeholder": "الدولة"
+      },
+      "note": {
+        "label": "ملاحظة",
+        "placeholder": "أي معلومات إضافية"
+      }
+    },
+    "whatsapp": {
+      "phone": {
+        "label": "رقم واتساب",
+        "placeholder": "+971 50 123 4567",
+        "hint": "استخدم الرقم الدولي كاملًا مع رمز الدولة."
+      },
+      "message": {
+        "label": "الرسالة",
+        "placeholder": "رسالة المحادثة المعبأة مسبقًا"
+      }
+    },
+    "location": {
+      "mode": {
+        "label": "مصدر الموقع"
+      },
+      "modeOptions": {
+        "coordinates": "إحداثيات",
+        "url": "رابط خريطة"
+      },
+      "latitude": {
+        "label": "خط العرض",
+        "placeholder": "24.4539"
+      },
+      "longitude": {
+        "label": "خط الطول",
+        "placeholder": "54.3773"
+      },
+      "format": {
+        "label": "يُفتح في"
+      },
+      "formatOptions": {
+        "maps": "خرائط Google (يعمل في كل مكان)",
+        "geo": "تطبيق الخرائط الافتراضي (رابط geo:)"
+      },
+      "label": {
+        "label": "اسم المكان",
+        "placeholder": "برج خليفة"
+      },
+      "mapsUrl": {
+        "label": "رابط خرائط Google",
+        "placeholder": "https://maps.app.goo.gl/…",
+        "hint": "في خرائط Google، اختر مشاركة وانسخ الرابط."
+      },
+      "useCurrent": "استخدام موقعي الحالي",
+      "locating": "جارٍ تحديد موقعك…",
+      "locateFailed": "تعذّر تحديد موقعك. اسمح بالوصول إلى الموقع أو أدخل الإحداثيات.",
+      "locateUnsupported": "لا يستطيع هذا المتصفح مشاركة موقعك. أدخل الإحداثيات بدلًا من ذلك."
+    }
+  },
+  "validation": {
+    "required": "هذا الحقل مطلوب.",
+    "url": "أدخل عنوان ويب صالحًا، مثل example.com.",
+    "urlProtocol": "الروابط المدعومة هي http و https فقط.",
+    "email": "أدخل بريدًا إلكترونيًا صالحًا، مثل name@example.com.",
+    "phone": "أدخل رقم هاتف صالحًا باستخدام الأرقام والمسافات و+ أو -.",
+    "whatsappPhone": "أدخل من 7 إلى 15 رقمًا بما فيها رمز الدولة.",
+    "ssidLength": "يجب ألا يتجاوز اسم الشبكة 32 بايت.",
+    "wpaLength": "كلمات مرور WPA من 8 إلى 63 حرفًا.",
+    "wepLength": "مفاتيح WEP من 5 أو 13 حرفًا، أو 10 أو 26 رقمًا سداسي عشري.",
+    "vcardName": "أضف الاسم الأول أو اسم العائلة أو الشركة.",
+    "latitude": "يجب أن يكون خط العرض رقمًا بين -90 و90.",
+    "longitude": "يجب أن يكون خط الطول رقمًا بين -180 و180.",
+    "tooLong": "حجم المحتوى {bytes} بايت، والحد الأقصى لمستوى التصحيح {level} هو {max}. اختصره أو اخفض مستوى التصحيح.",
+    "nameRequired": "أدخل اسمًا.",
+    "nameTooLong": "يجب ألا يتجاوز الاسم 80 حرفًا.",
+    "color": "أدخل لونًا سداسي عشري، مثل ‎#1a2b3c."
+  },
+  "editor": {
+    "untitled": "رمز QR بدون عنوان",
+    "nameLabel": "اسم التصميم",
+    "backToProjects": "العودة إلى المشاريع",
+    "save": "حفظ",
+    "saving": "جارٍ الحفظ…",
+    "saved": "تم حفظ كل التغييرات",
+    "unsaved": "تغييرات غير محفوظة",
+    "notSaved": "لم يُحفظ بعد",
+    "export": "تصدير",
+    "quickDownload": "تنزيل PNG",
+    "tabs": {
+      "content": "المحتوى",
+      "design": "التصميم",
+      "logo": "الشعار",
+      "settings": "الإعدادات"
+    },
+    "contentType": "نوع المحتوى",
+    "preview": "معاينة",
+    "previewLabel": "معاينة رمز QR",
+    "previewEmpty": "املأ المحتوى لإنشاء رمز QR.",
+    "previewInvalid": "صحّح الحقول المميزة لتحديث المعاينة.",
+    "previewError": "تعذّر رسم المعاينة. تحقق من الشعار والألوان ثم أعد المحاولة.",
+    "payload": "المحتوى المُرمَّز",
+    "payloadBytes": "{bytes} بايت",
+    "loadingProject": "جارٍ فتح التصميم…",
+    "notFoundTitle": "هذا التصميم غير موجود",
+    "notFoundBody": "ربما حُذف من علامة تبويب أخرى.",
+    "loadErrorTitle": "تعذّر فتح هذا التصميم",
+    "loadErrorBody": "التخزين المحلي غير متاح. اسمح ببيانات الموقع لهذه الصفحة ثم أعد المحاولة.",
+    "leaveTitle": "المغادرة دون حفظ؟",
+    "leaveBody": "ستفقد التغييرات التي أجريتها على هذا التصميم.",
+    "leaveConfirm": "مغادرة",
+    "leaveCancel": "متابعة التعديل",
+    "shortcutSave": "Ctrl + S"
+  },
+  "design": {
+    "presets": "أنماط جاهزة",
+    "presetNames": {
+      "classic": "كلاسيكي",
+      "ink": "حبر",
+      "ocean": "محيط",
+      "dusk": "غسق",
+      "forest": "غابة",
+      "ember": "جمر"
+    },
+    "applyPreset": "تطبيق النمط {name}",
+    "shapes": "الأشكال",
+    "dotStyle": "النقش",
+    "cornerSquareStyle": "إطارات الزوايا",
+    "cornerDotStyle": "مراكز الزوايا",
+    "dotStyles": {
+      "square": "مربع",
+      "dots": "نقاط",
+      "rounded": "مستدير",
+      "extra-rounded": "ناعم",
+      "classy": "أنيق",
+      "classy-rounded": "أنيق مستدير"
+    },
+    "cornerSquareStyles": {
+      "square": "مربع",
+      "extra-rounded": "مستدير",
+      "dot": "دائرة"
+    },
+    "cornerDotStyles": {
+      "square": "مربع",
+      "dot": "دائرة"
+    },
+    "colors": "الألوان",
+    "patternColor": "النقش",
+    "cornerSquareColor": "إطارات الزوايا",
+    "cornerDotColor": "مراكز الزوايا",
+    "matchPattern": "مطابقة لون النقش",
+    "gradient": "تدرّج",
+    "useGradient": "استخدام تدرّج لوني",
+    "gradientType": "نوع التدرّج",
+    "linear": "خطي",
+    "radial": "دائري",
+    "rotation": "الزاوية",
+    "startColor": "البداية",
+    "endColor": "النهاية",
+    "background": "الخلفية",
+    "backgroundColor": "لون الخلفية",
+    "transparent": "خلفية شفافة",
+    "transparentHint": "تحافظ صيغ PNG وSVG وPDF على الشفافية، وتستخدم JPEG خلفية بيضاء.",
+    "backgroundGradient": "استخدام تدرّج للخلفية",
+    "colorValue": "القيمة السداسية لـ {label}",
+    "pickColor": "اختيار لون {label}"
+  },
+  "logo": {
+    "title": "الشعار",
+    "dropTitle": "أفلت صورة هنا أو اختر ملفًا",
+    "dropHint": "PNG أو JPG أو SVG أو WebP، حتى 2 ميغابايت",
+    "choose": "اختيار صورة",
+    "replace": "استبدال",
+    "remove": "إزالة الشعار",
+    "current": "الشعار الحالي",
+    "size": "حجم الشعار",
+    "margin": "المساحة المحيطة",
+    "hideDots": "إزالة النقاط خلف الشعار",
+    "hideDotsHint": "يحافظ على وضوح الشعار، ويعتمد الرمز على تصحيح الأخطاء لتعويض الفراغ.",
+    "placementNote": "يوضع الشعار في المنتصف حيث يغطي أقل قدر من أنماط البيانات.",
+    "errorType": "نوع الملف غير مدعوم. استخدم PNG أو JPG أو SVG أو WebP.",
+    "errorSize": "حجم هذه الصورة {size} ميغابايت. اختر صورة أصغر من 2 ميغابايت.",
+    "errorRead": "تعذّرت قراءة هذه الصورة. ربما تكون تالفة؛ جرّب ملفًا آخر.",
+    "added": "تمت إضافة الشعار",
+    "ecRaised": "رُفع مستوى تصحيح الأخطاء إلى مرتفع ليبقى الرمز قابلًا للمسح مع الشعار.",
+    "removed": "تمت إزالة الشعار",
+    "adjust": "الحجم والمسافات"
+  },
+  "settings": {
+    "size": "حجم التصميم",
+    "sizeHint": "يحدد حجم المعاينة وتناسب الهوامش. اختر الدقة النهائية عند التصدير.",
+    "margin": "المنطقة الهادئة",
+    "marginHint": "حدّ فارغ حول الرمز تحتاجه الماسحات للعثور عليه.",
+    "errorCorrection": "تصحيح الأخطاء",
+    "errorCorrectionHint": "المستويات الأعلى تتحمل التلف والشعارات لكنها تزيد كثافة النقش.",
+    "levels": {
+      "L": "منخفض · يستعيد 7%",
+      "M": "متوسط · يستعيد 15%",
+      "Q": "ربعي · يستعيد 25%",
+      "H": "مرتفع · يستعيد 30%"
+    },
+    "pixels": "{value} بكسل",
+    "reset": "إعادة ضبط التصميم",
+    "resetDone": "أُعيد التصميم إلى الإعدادات الافتراضية",
+    "resetTitle": "إعادة ضبط التصميم؟",
+    "resetBody": "ستعود الألوان والأشكال والشعار والإعدادات إلى القيم الافتراضية، مع الاحتفاظ بالمحتوى.",
+    "resetConfirm": "إعادة الضبط",
+    "dimensions": "الحجم والمسافات"
+  },
+  "scan": {
+    "title": "فحص قابلية المسح",
+    "good": "جاهز للمسح",
+    "warning": "راجعه قبل الطباعة",
+    "error": "قد لا يُمسح",
+    "goodBody": "التباين والمنطقة الهادئة وحجم الشعار ضمن الحدود الآمنة.",
+    "contrast": "التباين {ratio}:1",
+    "lowContrast": "التباين {ratio}:1 فقط. اجعل النقش أغمق أو الخلفية أفتح.",
+    "weakContrast": "التباين {ratio}:1. استهدف 4:1 أو أعلى لمسح موثوق.",
+    "inverted": "نقش فاتح على خلفية داكنة. بعض الماسحات القديمة لا تقرأ الرموز المعكوسة.",
+    "logoNeedsHighEc": "استخدم تصحيح أخطاء ربعيًا أو مرتفعًا عند إضافة شعار.",
+    "logoTooLarge": "يغطي الشعار {percent}% من العرض. صغّره أو ارفع مستوى تصحيح الأخطاء.",
+    "smallMargin": "المنطقة الهادئة رفيعة جدًا. أضف هامشًا لتجد الماسحات حواف الرمز.",
+    "transparent": "خلفية شفافة: ضع الرمز على سطح فاتح وغير مزخرف."
+  },
+  "export": {
+    "title": "تصدير رمز QR",
+    "description": "اختر الصيغة والحجم، وسيُنزَّل الملف إلى جهازك.",
+    "format": "الصيغة",
+    "formats": {
+      "png": {
+        "label": "PNG",
+        "description": "صورة تدعم الشفافية"
+      },
+      "svg": {
+        "label": "SVG",
+        "description": "متجهي بأي حجم"
+      },
+      "jpeg": {
+        "label": "JPEG",
+        "description": "صورة بخلفية مصمتة"
+      },
+      "pdf": {
+        "label": "PDF",
+        "description": "صفحة جاهزة للطباعة"
+      }
+    },
+    "resolution": "الدقة",
+    "customSize": "حجم مخصص بالبكسل",
+    "sizeRange": "بين {min} و{max} بكسل.",
+    "svgNote": "SVG صيغة متجهية، وهذا الحجم هو حجم العرض الافتراضي فقط.",
+    "pageSize": "حجم الصفحة",
+    "pageSizes": {
+      "a4": "A4",
+      "letter": "Letter الأمريكي",
+      "fit": "بحجم الرمز"
+    },
+    "printSize": "حجم الطباعة",
+    "printSizeValue": "{mm} مم",
+    "printNote": "مضمّن بدقة 300 نقطة/بوصة ({px} بكسل). للمسح الموثوق، اطبعه بعرض 20 مم على الأقل.",
+    "fileName": "اسم الملف: {name}",
+    "download": "تنزيل {format}",
+    "exporting": "جارٍ التصدير…",
+    "done": "تم تنزيل {file}",
+    "failed": "فشل التصدير. جرّب حجمًا أصغر أو صيغة أخرى.",
+    "invalid": "أضف محتوى صالحًا قبل التصدير."
+  },
+  "projects": {
+    "saveTitle": "حفظ التصميم",
+    "saveDescription": "سمِّ هذا التصميم لتجده في مشاريعك.",
+    "renameTitle": "إعادة تسمية التصميم",
+    "nameLabel": "الاسم",
+    "deleteTitle": "حذف «{name}»؟",
+    "deleteBody": "سيُزال التصميم من هذا المتصفح، ولا يمكن التراجع عن ذلك.",
+    "copyName": "{name} (نسخة)",
+    "created": "تم حفظ التصميم",
+    "updated": "تم حفظ التغييرات",
+    "renamed": "أُعيدت التسمية إلى «{name}»",
+    "duplicated": "تم إنشاء «{name}»",
+    "deleted": "تم حذف «{name}»",
+    "saveFailed": "تعذّر الحفظ. قد تكون مساحة تخزين المتصفح ممتلئة أو محظورة.",
+    "actionFailed": "لم ينجح الإجراء. أعد تحميل الصفحة وحاول مرة أخرى.",
+    "invalidSave": "أضف محتوى صالحًا قبل الحفظ."
+  },
+  "errors": {
+    "notFoundTitle": "هذه الصفحة غير موجودة",
+    "notFoundBody": "تحقق من العنوان أو عد إلى مشاريعك.",
+    "unexpectedTitle": "حدث خطأ ما",
+    "unexpectedBody": "واجهت الصفحة خطأ غير متوقع. أعد المحاولة؛ تصاميمك المحفوظة لم تتأثر."
+  }
+}

@@ -1,0 +1,210 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * QR Studio palette
+ *   Ink      #0F141C  app background (dark)
+ *   Panel    #151C27  raised surfaces (dark)
+ *   Line     #243042  borders and dividers (dark)
+ *   Mist     #9AA6B8  secondary text (dark)
+ *   Paper    #F4F6F9  proof sheet / light background
+ *   Process  #1FB5E0  accent, borrowed from the cyan of CMYK print proofs
+ */
+:root {
+  --radius: 0.625rem;
+  --background: #f4f6f9;
+  --foreground: #121925;
+  --card: #ffffff;
+  --card-foreground: #121925;
+  --popover: #ffffff;
+  --popover-foreground: #121925;
+  --primary: #0a7ea4;
+  --primary-foreground: #ffffff;
+  --secondary: #e9edf2;
+  --secondary-foreground: #121925;
+  --muted: #eceff4;
+  --muted-foreground: #556073;
+  --accent: #e4f4fa;
+  --accent-foreground: #0b4f66;
+  --destructive: #c92a3a;
+  --destructive-foreground: #ffffff;
+  --warning: #9a5b00;
+  --success: #1c7c4c;
+  --border: #dde2ea;
+  --input: #d3d9e2;
+  --ring: #0a7ea4;
+  --stage: #e6eaf0;
+  --stage-line: #c6cdd8;
+  --paper: #ffffff;
+}
+
+.dark {
+  --background: #0f141c;
+  --foreground: #e7ebf1;
+  --card: #151c27;
+  --card-foreground: #e7ebf1;
+  --popover: #18202c;
+  --popover-foreground: #e7ebf1;
+  --primary: #1fb5e0;
+  --primary-foreground: #04212b;
+  --secondary: #1c2533;
+  --secondary-foreground: #e7ebf1;
+  --muted: #1a2230;
+  --muted-foreground: #9aa6b8;
+  --accent: #172b38;
+  --accent-foreground: #9fe3f7;
+  --destructive: #f2555a;
+  --destructive-foreground: #ffffff;
+  --warning: #f0b450;
+  --success: #4cc38a;
+  --border: #243042;
+  --input: #2c3a4f;
+  --ring: #1fb5e0;
+  --stage: #0b1017;
+  --stage-line: #2a3649;
+  --paper: #f4f6f9;
+}
+
+@theme inline {
+  --font-sans: var(--font-plex), var(--font-plex-arabic), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-bricolage), var(--font-plex-arabic), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-warning: var(--warning);
+  --color-success: var(--success);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-stage: var(--stage);
+  --color-stage-line: var(--stage-line);
+  --color-paper: var(--paper);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    color-scheme: light;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "ss01", "cv11";
+  }
+  /* Arabic text reads better with the Arabic face first and a little more leading. */
+  html[lang="ar"] body {
+    font-family: var(--font-plex-arabic), var(--font-plex), ui-sans-serif, system-ui, sans-serif;
+    line-height: 1.65;
+  }
+  html[lang="ar"] .font-display {
+    font-family: var(--font-plex-arabic), ui-sans-serif, system-ui, sans-serif;
+    letter-spacing: 0;
+  }
+  input[type="color"] {
+    -webkit-appearance: none;
+    appearance: none;
+  }
+  input[type="color"]::-webkit-color-swatch-wrapper {
+    padding: 0;
+  }
+  input[type="color"]::-webkit-color-swatch {
+    border: none;
+    border-radius: 4px;
+  }
+  input[type="color"]::-moz-color-swatch {
+    border: none;
+    border-radius: 4px;
+  }
+}
+
+@layer components {
+  /* The proof stage: a print-proof sheet with crop marks around the live preview. */
+  .proof-stage {
+    background-color: var(--stage);
+    background-image: radial-gradient(var(--stage-line) 1px, transparent 1px);
+    background-size: 18px 18px;
+  }
+  .crop-marks {
+    position: relative;
+  }
+  .crop-marks::before,
+  .crop-marks::after {
+    content: "";
+    position: absolute;
+    inset: -14px;
+    pointer-events: none;
+    --mark: var(--muted-foreground);
+    background:
+      linear-gradient(var(--mark), var(--mark)) top left / 10px 1px no-repeat,
+      linear-gradient(var(--mark), var(--mark)) top left / 1px 10px no-repeat,
+      linear-gradient(var(--mark), var(--mark)) top right / 10px 1px no-repeat,
+      linear-gradient(var(--mark), var(--mark)) top right / 1px 10px no-repeat,
+      linear-gradient(var(--mark), var(--mark)) bottom left / 10px 1px no-repeat,
+      linear-gradient(var(--mark), var(--mark)) bottom left / 1px 10px no-repeat,
+      linear-gradient(var(--mark), var(--mark)) bottom right / 10px 1px no-repeat,
+      linear-gradient(var(--mark), var(--mark)) bottom right / 1px 10px no-repeat;
+    opacity: 0.6;
+  }
+  .crop-marks::after {
+    /* Registration targets centred on each edge. */
+    inset: -22px;
+    background:
+      radial-gradient(circle, transparent 3px, var(--mark) 3px, var(--mark) 4px, transparent 4px) top center / 10px 10px no-repeat,
+      radial-gradient(circle, transparent 3px, var(--mark) 3px, var(--mark) 4px, transparent 4px) bottom center / 10px 10px no-repeat;
+    opacity: 0.45;
+  }
+  .qr-canvas svg,
+  .qr-canvas canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  /* Checkerboard shown behind transparent backgrounds. */
+  .checkerboard {
+    background-color: #ffffff;
+    background-image:
+      linear-gradient(45deg, #e5e8ee 25%, transparent 25%),
+      linear-gradient(-45deg, #e5e8ee 25%, transparent 25%),
+      linear-gradient(45deg, transparent 75%, #e5e8ee 75%),
+      linear-gradient(-45deg, transparent 75%, #e5e8ee 75%);
+    background-size: 16px 16px;
+    background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

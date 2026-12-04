@@ -1,0 +1,520 @@
+{
+  "meta": {
+    "title": "QR Studio",
+    "description": "Create, style and export QR codes that scan reliably. Your designs stay in your browser."
+  },
+  "common": {
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "delete": "Delete",
+    "rename": "Rename",
+    "duplicate": "Duplicate",
+    "open": "Open",
+    "retry": "Try again",
+    "copy": "Copy",
+    "copied": "Copied to clipboard",
+    "copyFailed": "Couldn't copy. Select the text and copy it manually.",
+    "optional": "Optional",
+    "on": "On",
+    "off": "Off",
+    "skipToContent": "Skip to content",
+    "loading": "Loading…",
+    "moreActions": "More actions for {name}",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password"
+  },
+  "nav": {
+    "projects": "Projects",
+    "newQr": "New QR code",
+    "home": "QR Studio home"
+  },
+  "theme": {
+    "label": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "ar": "العربية",
+    "fr": "Français"
+  },
+  "dashboard": {
+    "title": "Your QR codes",
+    "subtitle": "Designs are saved in this browser only. Nothing is uploaded.",
+    "count": {
+      "zero": "No saved designs",
+      "one": "{count} saved design",
+      "two": "{count} saved designs",
+      "few": "{count} saved designs",
+      "many": "{count} saved designs",
+      "other": "{count} saved designs"
+    },
+    "searchLabel": "Search designs",
+    "searchPlaceholder": "Search by name",
+    "sortLabel": "Sort by",
+    "sort": {
+      "updated": "Last edited",
+      "created": "Date created",
+      "name": "Name"
+    },
+    "quickStart": "Start from a content type",
+    "emptyTitle": "No saved designs yet",
+    "emptyBody": "Choose what your QR code should open, style it, then save it here to edit or export later.",
+    "emptyAction": "Create a QR code",
+    "noResultsTitle": "No designs match “{query}”",
+    "noResultsBody": "Check the spelling or clear the search to see every design.",
+    "clearSearch": "Clear search",
+    "errorTitle": "Saved designs couldn't be loaded",
+    "errorBody": "This browser blocked local storage. Allow site data for this page, then try again.",
+    "edited": "Edited {date}",
+    "download": "Download PNG",
+    "noPreview": "No preview"
+  },
+  "types": {
+    "url": {
+      "label": "Website",
+      "description": "Open a web page"
+    },
+    "text": {
+      "label": "Text",
+      "description": "Show a short message"
+    },
+    "wifi": {
+      "label": "Wi-Fi",
+      "description": "Join a network"
+    },
+    "email": {
+      "label": "Email",
+      "description": "Write an email"
+    },
+    "phone": {
+      "label": "Phone",
+      "description": "Call a number"
+    },
+    "sms": {
+      "label": "SMS",
+      "description": "Send a text message"
+    },
+    "vcard": {
+      "label": "Contact",
+      "description": "Save a contact card"
+    },
+    "whatsapp": {
+      "label": "WhatsApp",
+      "description": "Start a chat"
+    },
+    "location": {
+      "label": "Location",
+      "description": "Open a map pin"
+    }
+  },
+  "fields": {
+    "url": {
+      "url": {
+        "label": "Web address",
+        "placeholder": "https://example.com",
+        "hint": "https:// is added if you leave it out."
+      }
+    },
+    "text": {
+      "text": {
+        "label": "Message",
+        "placeholder": "Type the text people will see after scanning"
+      }
+    },
+    "wifi": {
+      "ssid": {
+        "label": "Network name (SSID)",
+        "placeholder": "My home network"
+      },
+      "encryption": {
+        "label": "Security"
+      },
+      "password": {
+        "label": "Password",
+        "placeholder": "Network password"
+      },
+      "hidden": {
+        "label": "Hidden network",
+        "hint": "Turn on if the network doesn't broadcast its name."
+      },
+      "encryptionOptions": {
+        "WPA": "WPA / WPA2 / WPA3",
+        "WEP": "WEP",
+        "nopass": "No password"
+      }
+    },
+    "email": {
+      "to": {
+        "label": "Recipient",
+        "placeholder": "name@example.com"
+      },
+      "subject": {
+        "label": "Subject",
+        "placeholder": "What the email is about"
+      },
+      "body": {
+        "label": "Message",
+        "placeholder": "Pre-filled message text"
+      }
+    },
+    "phone": {
+      "phone": {
+        "label": "Phone number",
+        "placeholder": "+1 555 010 0199",
+        "hint": "Include the country code so it works abroad."
+      }
+    },
+    "sms": {
+      "phone": {
+        "label": "Phone number",
+        "placeholder": "+1 555 010 0199"
+      },
+      "message": {
+        "label": "Message",
+        "placeholder": "Pre-filled text message"
+      }
+    },
+    "vcard": {
+      "sectionPerson": "Person",
+      "sectionContact": "Contact details",
+      "sectionAddress": "Address",
+      "firstName": {
+        "label": "First name",
+        "placeholder": "Layla"
+      },
+      "lastName": {
+        "label": "Last name",
+        "placeholder": "Haddad"
+      },
+      "organization": {
+        "label": "Company",
+        "placeholder": "Company name"
+      },
+      "title": {
+        "label": "Job title",
+        "placeholder": "Product designer"
+      },
+      "mobile": {
+        "label": "Mobile",
+        "placeholder": "+1 555 010 0199"
+      },
+      "workPhone": {
+        "label": "Work phone",
+        "placeholder": "+1 555 010 0100"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "name@example.com"
+      },
+      "website": {
+        "label": "Website",
+        "placeholder": "example.com"
+      },
+      "street": {
+        "label": "Street",
+        "placeholder": "12 Market Street"
+      },
+      "city": {
+        "label": "City",
+        "placeholder": "City"
+      },
+      "region": {
+        "label": "State or region",
+        "placeholder": "Region"
+      },
+      "postalCode": {
+        "label": "Postal code",
+        "placeholder": "Postal code"
+      },
+      "country": {
+        "label": "Country",
+        "placeholder": "Country"
+      },
+      "note": {
+        "label": "Note",
+        "placeholder": "Anything else to include"
+      }
+    },
+    "whatsapp": {
+      "phone": {
+        "label": "WhatsApp number",
+        "placeholder": "+971 50 123 4567",
+        "hint": "Use the full international number with country code."
+      },
+      "message": {
+        "label": "Message",
+        "placeholder": "Pre-filled chat message"
+      }
+    },
+    "location": {
+      "mode": {
+        "label": "Location source"
+      },
+      "modeOptions": {
+        "coordinates": "Coordinates",
+        "url": "Maps link"
+      },
+      "latitude": {
+        "label": "Latitude",
+        "placeholder": "48.8584"
+      },
+      "longitude": {
+        "label": "Longitude",
+        "placeholder": "2.2945"
+      },
+      "format": {
+        "label": "Opens in"
+      },
+      "formatOptions": {
+        "maps": "Google Maps (works everywhere)",
+        "geo": "Default map app (geo: link)"
+      },
+      "label": {
+        "label": "Place name",
+        "placeholder": "Eiffel Tower"
+      },
+      "mapsUrl": {
+        "label": "Google Maps link",
+        "placeholder": "https://maps.app.goo.gl/…",
+        "hint": "In Google Maps, choose Share and copy the link."
+      },
+      "useCurrent": "Use my current location",
+      "locating": "Finding your location…",
+      "locateFailed": "Couldn't get your location. Allow location access or enter coordinates.",
+      "locateUnsupported": "This browser can't share your location. Enter coordinates instead."
+    }
+  },
+  "validation": {
+    "required": "This field is required.",
+    "url": "Enter a valid web address, like example.com.",
+    "urlProtocol": "Only http and https links are supported.",
+    "email": "Enter a valid email address, like name@example.com.",
+    "phone": "Enter a valid phone number using digits, spaces, + or -.",
+    "whatsappPhone": "Enter 7 to 15 digits including the country code.",
+    "ssidLength": "Network names can be at most 32 bytes.",
+    "wpaLength": "WPA passwords are 8 to 63 characters.",
+    "wepLength": "WEP keys are 5 or 13 characters, or 10 or 26 hex digits.",
+    "vcardName": "Add a first name, last name or company.",
+    "latitude": "Latitude must be a number between -90 and 90.",
+    "longitude": "Longitude must be a number between -180 and 180.",
+    "tooLong": "The content is {bytes} bytes, but level {level} error correction holds at most {max}. Shorten it or lower error correction.",
+    "nameRequired": "Enter a name.",
+    "nameTooLong": "Names can be at most 80 characters.",
+    "color": "Enter a hex color, like #1a2b3c."
+  },
+  "editor": {
+    "untitled": "Untitled QR code",
+    "nameLabel": "Design name",
+    "backToProjects": "Back to projects",
+    "save": "Save",
+    "saving": "Saving…",
+    "saved": "All changes saved",
+    "unsaved": "Unsaved changes",
+    "notSaved": "Not saved yet",
+    "export": "Export",
+    "quickDownload": "Download PNG",
+    "tabs": {
+      "content": "Content",
+      "design": "Design",
+      "logo": "Logo",
+      "settings": "Settings"
+    },
+    "contentType": "Content type",
+    "preview": "Preview",
+    "previewLabel": "QR code preview",
+    "previewEmpty": "Fill in the content to generate your QR code.",
+    "previewInvalid": "Fix the highlighted fields to update the preview.",
+    "previewError": "The preview couldn't be drawn. Check the logo and colors, then try again.",
+    "payload": "Encoded content",
+    "payloadBytes": "{bytes} bytes",
+    "loadingProject": "Opening design…",
+    "notFoundTitle": "This design doesn't exist",
+    "notFoundBody": "It may have been deleted in another tab.",
+    "loadErrorTitle": "This design couldn't be opened",
+    "loadErrorBody": "Local storage isn't available. Allow site data for this page, then try again.",
+    "leaveTitle": "Leave without saving?",
+    "leaveBody": "Your changes to this design will be lost.",
+    "leaveConfirm": "Leave",
+    "leaveCancel": "Keep editing",
+    "shortcutSave": "Ctrl + S"
+  },
+  "design": {
+    "presets": "Presets",
+    "presetNames": {
+      "classic": "Classic",
+      "ink": "Ink",
+      "ocean": "Ocean",
+      "dusk": "Dusk",
+      "forest": "Forest",
+      "ember": "Ember"
+    },
+    "applyPreset": "Apply {name} preset",
+    "shapes": "Shapes",
+    "dotStyle": "Pattern",
+    "cornerSquareStyle": "Corner frames",
+    "cornerDotStyle": "Corner centers",
+    "dotStyles": {
+      "square": "Square",
+      "dots": "Dots",
+      "rounded": "Rounded",
+      "extra-rounded": "Soft",
+      "classy": "Classy",
+      "classy-rounded": "Classy rounded"
+    },
+    "cornerSquareStyles": {
+      "square": "Square",
+      "extra-rounded": "Rounded",
+      "dot": "Circle"
+    },
+    "cornerDotStyles": {
+      "square": "Square",
+      "dot": "Circle"
+    },
+    "colors": "Colors",
+    "patternColor": "Pattern",
+    "cornerSquareColor": "Corner frames",
+    "cornerDotColor": "Corner centers",
+    "matchPattern": "Match pattern color",
+    "gradient": "Gradient",
+    "useGradient": "Use a gradient",
+    "gradientType": "Gradient type",
+    "linear": "Linear",
+    "radial": "Radial",
+    "rotation": "Angle",
+    "startColor": "Start",
+    "endColor": "End",
+    "background": "Background",
+    "backgroundColor": "Background color",
+    "transparent": "Transparent background",
+    "transparentHint": "PNG, SVG and PDF keep transparency. JPEG uses white.",
+    "backgroundGradient": "Use a background gradient",
+    "colorValue": "{label} hex value",
+    "pickColor": "Pick {label} color"
+  },
+  "logo": {
+    "title": "Logo",
+    "dropTitle": "Drop an image or choose a file",
+    "dropHint": "PNG, JPG, SVG or WebP, up to 2 MB",
+    "choose": "Choose image",
+    "replace": "Replace",
+    "remove": "Remove logo",
+    "current": "Current logo",
+    "size": "Logo size",
+    "margin": "Clear space",
+    "hideDots": "Remove dots behind logo",
+    "hideDotsHint": "Keeps the logo clean. The code relies on error correction to fill the gap.",
+    "placementNote": "The logo is centered, where it covers the fewest data patterns.",
+    "errorType": "This file type isn't supported. Use PNG, JPG, SVG or WebP.",
+    "errorSize": "This image is {size} MB. Choose one under 2 MB.",
+    "errorRead": "This image couldn't be read. It may be damaged; try another file.",
+    "added": "Logo added",
+    "ecRaised": "Error correction raised to High so the code still scans with a logo.",
+    "removed": "Logo removed",
+    "adjust": "Size and spacing"
+  },
+  "settings": {
+    "size": "Design size",
+    "sizeHint": "Sets the preview size and how margins scale. Choose the final resolution when exporting.",
+    "margin": "Quiet zone",
+    "marginHint": "Empty border around the code. Scanners need it to find the code.",
+    "errorCorrection": "Error correction",
+    "errorCorrectionHint": "Higher levels survive damage and logos but make the pattern denser.",
+    "levels": {
+      "L": "Low · recovers 7%",
+      "M": "Medium · recovers 15%",
+      "Q": "Quartile · recovers 25%",
+      "H": "High · recovers 30%"
+    },
+    "pixels": "{value} px",
+    "reset": "Reset design",
+    "resetDone": "Design reset to defaults",
+    "resetTitle": "Reset the design?",
+    "resetBody": "Colors, shapes, logo and settings return to their defaults. Your content is kept.",
+    "resetConfirm": "Reset design",
+    "dimensions": "Size and spacing"
+  },
+  "scan": {
+    "title": "Scan check",
+    "good": "Ready to scan",
+    "warning": "Check before printing",
+    "error": "May not scan",
+    "goodBody": "Contrast, quiet zone and logo size are within safe limits.",
+    "contrast": "Contrast {ratio}:1",
+    "lowContrast": "Contrast is only {ratio}:1. Make the pattern darker or the background lighter.",
+    "weakContrast": "Contrast is {ratio}:1. Aim for 4:1 or higher for reliable scanning.",
+    "inverted": "Light pattern on a dark background. Some older scanners can't read inverted codes.",
+    "logoNeedsHighEc": "Use Quartile or High error correction when adding a logo.",
+    "logoTooLarge": "The logo covers {percent}% of the width. Make it smaller or raise error correction.",
+    "smallMargin": "The quiet zone is very thin. Add margin so scanners can find the edges.",
+    "transparent": "Transparent background: place the code on a light, plain surface."
+  },
+  "export": {
+    "title": "Export QR code",
+    "description": "Choose a format and size. The file downloads to your device.",
+    "format": "Format",
+    "formats": {
+      "png": {
+        "label": "PNG",
+        "description": "Image with transparency"
+      },
+      "svg": {
+        "label": "SVG",
+        "description": "Vector, scales to any size"
+      },
+      "jpeg": {
+        "label": "JPEG",
+        "description": "Image on a solid background"
+      },
+      "pdf": {
+        "label": "PDF",
+        "description": "Print-ready page"
+      }
+    },
+    "resolution": "Resolution",
+    "customSize": "Custom size in pixels",
+    "sizeRange": "Between {min} and {max} px.",
+    "svgNote": "SVG is a vector format. This size is only the default display size.",
+    "pageSize": "Page size",
+    "pageSizes": {
+      "a4": "A4",
+      "letter": "US Letter",
+      "fit": "Fit to code"
+    },
+    "printSize": "Printed size",
+    "printSizeValue": "{mm} mm",
+    "printNote": "Embedded at 300 DPI ({px} px). For reliable scans, print at least 20 mm wide.",
+    "fileName": "File name: {name}",
+    "download": "Download {format}",
+    "exporting": "Exporting…",
+    "done": "Downloaded {file}",
+    "failed": "Export failed. Try a smaller size or another format.",
+    "invalid": "Add valid content before exporting."
+  },
+  "projects": {
+    "saveTitle": "Save design",
+    "saveDescription": "Name this design so you can find it in your projects.",
+    "renameTitle": "Rename design",
+    "nameLabel": "Name",
+    "deleteTitle": "Delete “{name}”?",
+    "deleteBody": "This removes the design from this browser. It can't be undone.",
+    "copyName": "{name} (copy)",
+    "created": "Design saved",
+    "updated": "Changes saved",
+    "renamed": "Renamed to “{name}”",
+    "duplicated": "Created “{name}”",
+    "deleted": "Deleted “{name}”",
+    "saveFailed": "Couldn't save. Browser storage may be full or blocked.",
+    "actionFailed": "That didn't work. Reload the page and try again.",
+    "invalidSave": "Add valid content before saving."
+  },
+  "errors": {
+    "notFoundTitle": "This page doesn't exist",
+    "notFoundBody": "Check the address, or go back to your projects.",
+    "unexpectedTitle": "Something went wrong",
+    "unexpectedBody": "The page hit an unexpected error. Try again; your saved designs are not affected."
+  }
+}
