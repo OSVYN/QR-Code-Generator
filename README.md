@@ -78,7 +78,7 @@ The interface is available in English, French and Arabic (with full right-to-lef
 Requirements: Node.js 20.9 or newer and npm.
 
 ```bash
-git clone https://github.com/<your-account>/qr-studio.git
+git clone https://github.com/OSVYN/QR-Code-Generator.git
 cd qr-studio
 npm install
 npm run dev
